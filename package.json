@@ -1,0 +1,12 @@
+{
+  "name": "renovation-shared-backend",
+  "version": "1.0.0",
+  "description": "装修管理工作台 v4 共享后端",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
